@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#183f3c">
+<title>محل أبوي</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<style>
+:root{--ink:#183f3c;--muted:#647774;--paper:#f3f6f3;--white:#fff;--line:#dfe8e2;--accent:#e0efdf;--orange:#ffddaa;--shadow:0 10px 35px #183f3c0b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font-family:Tahoma,Arial,sans-serif;color:var(--ink);line-height:1.65;font-size:0.9375rem}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #95b8a3;outline-offset:2px}button{border:0;color:inherit}.wrap{max-width:970px;margin:auto;padding:0 20px 105px}.header{display:flex;align-items:center;justify-content:space-between;padding:22px 0 16px}.brand{display:flex;align-items:center;gap:12px}.logo{height:46px;width:46px;border-radius:15px;background:var(--ink);color:white;display:grid;place-items:center;font-size:1.5rem}.brand strong{display:block;font-size:1.1875rem}.brand small{color:var(--muted);font-size:0.75rem}.round{padding:10px 14px;border-radius:12px;background:white;border:1px solid var(--line)}.hero{background:#1b4943;color:white;border-radius:25px;padding:25px 25px 22px;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:before{content:"";position:absolute;width:220px;height:220px;border:1px solid #ffffff24;border-radius:50%;left:-100px;top:-130px;box-shadow:0 0 0 30px #ffffff09,0 0 0 65px #ffffff06}.hero h1{font-size:clamp(1.5625rem,5vw,2.3125rem);line-height:1.3;margin:5px 0 12px}.hero p{margin:0 0 19px;color:#d2e5db;max-width:500px;font-size:0.875rem}.hero .eyebrow{color:#a8d2b9;font-size:0.75rem;font-weight:bold}.primary,.secondary,.danger{border-radius:13px;padding:11px 17px;font-weight:bold;display:inline-flex;align-items:center;justify-content:center;gap:7px}.primary{background:var(--ink);color:white}.hero .primary{background:#dcecce;color:#183f3c}.secondary{background:white;border:1px solid var(--line)}.danger{background:#fce8e6;color:#993730}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;margin:16px 0 23px}.stat{background:white;border:1px solid var(--line);border-radius:16px;padding:13px 12px;text-align:center}.stat strong{display:block;font-size:1.625rem;line-height:1.1}.stat small{color:var(--muted);font-size:0.6875rem}.section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:20px 0 12px}.section-head h2{margin:0;font-size:1.1875rem}.link{background:transparent;color:#3f715b;padding:5px;font-size:0.8125rem;font-weight:bold}.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.cat{border-radius:17px;border:1px solid var(--line);background:white;text-align:right;padding:14px;min-height:105px}.cat .emoji{display:grid;place-items:center;background:#e5f1e4;width:34px;height:34px;border-radius:10px;font-size:1.1875rem;margin-bottom:9px}.cat strong{display:block;font-size:0.8125rem}.cat small{color:var(--muted);font-size:0.6875rem}.cat:nth-child(2n) .emoji{background:#f6ebd9}.search{display:flex;align-items:center;gap:10px;margin:15px 0;background:white;border:1px solid var(--line);padding:10px 14px;border-radius:14px}.search input{width:100%;border:0;outline:none!important;background:transparent;color:var(--ink);min-width:0}.chips{display:flex;gap:8px;overflow:auto;padding:0 0 8px;scrollbar-width:thin}.chip{flex:none;background:white;border:1px solid var(--line);border-radius:30px;padding:7px 13px;font-size:0.75rem;white-space:nowrap}.chip.active{background:var(--ink);color:white;border-color:var(--ink)}.services{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.service{background:white;border:1px solid var(--line);border-radius:18px;padding:16px;text-align:right;display:block;min-width:0;position:relative}.service:hover,.cat:hover{border-color:#a8c3ae}.service h3{margin:7px 0 4px;font-size:1rem;overflow-wrap:anywhere}.service p{margin:0;color:var(--muted);font-size:0.75rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}.tag{font-size:0.6875rem;color:#40705c;background:#eaf3ea;display:inline-block;border-radius:7px;padding:2px 7px}.tag.draft{background:#f7ead3;color:#87601f}.service-foot{margin-top:15px;display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:0.6875rem;gap:8px}.done{color:#377141;font-weight:bold}.empty{padding:32px 18px;border:1px dashed #c4d5ca;border-radius:17px;text-align:center;color:var(--muted);grid-column:1/-1}.nav{position:fixed;bottom:0;left:0;right:0;z-index:5;background:#ffffffed;backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:8px 10px max(9px,env(safe-area-inset-bottom));display:flex;justify-content:center}.nav-inner{width:100%;max-width:550px;display:flex;justify-content:space-around;gap:4px}.nav button{flex:1;border-radius:12px;background:transparent;font-size:0.6875rem;color:var(--muted);padding:6px 2px}.nav button span{display:block;font-size:1.3125rem;line-height:1.25;margin-bottom:3px}.nav button.active{background:#e4f0e4;color:var(--ink);font-weight:bold}.screen{display:none}.screen.on{display:block}.page-title{font-size:1.625rem;margin:8px 0 0}.subtitle{color:var(--muted);margin:3px 0 19px;font-size:0.8125rem}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:17px;margin:12px 0}.panel h3{margin:0 0 10px;font-size:1.0625rem}.settings-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.settings-row:last-child{border-bottom:0}.settings-row strong{display:block}.settings-row small{color:var(--muted);display:block;font-size:0.75rem}.actions{display:flex;flex-wrap:wrap;gap:8px}.back{background:transparent;color:#43725e;padding:5px 0;font-weight:bold}.detail-head{margin:10px 0 15px}.detail-head h1{font-size:1.6875rem;line-height:1.35;margin:10px 0;overflow-wrap:anywhere}.detail-head p,.content-text{white-space:pre-wrap;overflow-wrap:anywhere}.step{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line)}.step:last-child{border:0}.number{flex:none;background:#e5efdf;font-weight:bold;width:29px;height:29px;display:grid;place-items:center;border-radius:10px}.step p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;min-width:0}.note{background:#fff6e7;border-color:#f0e2cb}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.full{grid-column:1/-1}label{display:block;font-size:0.8125rem;font-weight:bold;margin:0 0 5px}input:not([type=file]),select,textarea{width:100%;border:1px solid #d4e0d7;background:#fbfdfb;border-radius:11px;padding:11px;color:var(--ink);line-height:1.5}textarea{resize:vertical;min-height:95px}.search input{padding:0;border:0;background:transparent}.form-note{font-size:0.75rem;color:var(--muted);margin:4px 0}.modal-layer{position:fixed;inset:0;z-index:15;background:#15312b66;display:none;align-items:flex-end;justify-content:center;padding:12px}.modal-layer.open{display:flex}.modal{background:white;border-radius:22px;width:100%;max-width:670px;max-height:92vh;overflow:auto;padding:20px;box-shadow:0 20px 80px #0003}.modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}.modal-head h2{margin:0;font-size:1.25rem}.modal-close{background:#edf3ed;border-radius:10px;width:35px;height:35px;font-size:1.25rem}.form-actions{display:flex;justify-content:space-between;gap:8px;margin-top:18px;flex-wrap:wrap}.toast{position:fixed;bottom:88px;left:50%;transform:translateX(-50%);z-index:50;background:#183f3c;color:white;max-width:90%;padding:10px 17px;border-radius:12px;box-shadow:var(--shadow);display:none;text-align:center;font-size:0.8125rem}.toast.show{display:block}.progress-line{height:8px;background:#e7eee7;border-radius:20px;overflow:hidden;margin:10px 0}.progress-line div{height:100%;background:#62956b;border-radius:20px;transition:width .2s}.switch{width:44px!important;height:25px;appearance:none;border:0!important;border-radius:20px!important;background:#cbd5cf!important;position:relative;cursor:pointer;flex:none;padding:0!important}.switch:before{content:"";position:absolute;background:white;width:19px;height:19px;top:3px;right:3px;border-radius:50%;transition:.18s}.switch:checked{background:#518764!important}.switch:checked:before{transform:translateX(-19px)}.cat-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.cat-row:last-child{border-bottom:0}.cat-row strong{overflow-wrap:anywhere}.small-btn{font-size:0.75rem;background:#eff4ef;padding:7px 10px;border-radius:9px}.small-btn.red{color:#a6473a;background:#fff0ec}.hide{display:none!important}@media(max-width:600px){.wrap{padding:0 14px 100px}.header{padding:16px 0 14px}.hero{padding:22px 19px}.services{grid-template-columns:1fr}.categories{grid-template-columns:repeat(3,1fr);gap:7px}.cat{padding:10px;min-height:97px}.cat strong{font-size:0.75rem}.stats{gap:7px}.stat{padding:12px 5px}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}.modal-layer{padding:0}.modal{border-radius:22px 22px 0 0;max-height:94dvh;padding:18px 15px max(20px,env(safe-area-inset-bottom))}}
+
+.voice-btn{display:inline-flex;align-items:center;gap:5px;background:#e9f2e8;color:#285341;border:1px solid #d3e3d2;border-radius:10px;padding:6px 10px;font-size:0.75rem;white-space:nowrap;min-height:34px}
+.search .voice-btn{padding:5px 7px;font-size:0.6875rem}.voice-btn.listening{background:#fbe4e2;color:#9c3832;border-color:#f1c4c0}
+.voice-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 6px}
+.voice-row label{margin:0}
+.voice-status{font-size:0.75rem;color:#567267;margin:5px 0 9px;min-height:16px}
+.save-error{border:1px solid #f1d1bc;background:#fff4e7;color:#764729;border-radius:13px;padding:10px 12px;margin-top:12px;font-size:0.8125rem}
+.save-error button{margin-top:8px}
+.form-actions{position:sticky;bottom:-18px;background:white;padding:12px 0;z-index:2;border-top:1px solid var(--line)}
+@media(max-width:600px){.form-actions{bottom:-20px}}
+
+.font-control{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.font-control button{min-width:42px;min-height:44px}
+.font-control output{min-width:60px;text-align:center;font-size:.875rem;font-weight:bold}
+.font-example{margin:12px 0 0;font-size:1rem}
+#confirmLayer{z-index:30;align-items:center;padding:16px}
+#confirmLayer .modal{max-width:440px;border-radius:22px}
+#confirmLayer .actions{justify-content:flex-end;margin-top:18px}
+#confirmMessage{white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0}
+#confirmLayer .danger{min-height:44px}
+.voice-row{flex-wrap:wrap}.voice-row label{flex:1;min-width:110px}
+.header{flex-wrap:wrap;gap:8px}.brand{min-width:0;flex:1}.brand strong{overflow-wrap:anywhere}
+@media(max-width:600px){.categories{grid-template-columns:repeat(2,minmax(0,1fr))}.nav button{overflow-wrap:anywhere}.stat{overflow-wrap:anywhere}}
+
+/* الدخول والحسابات */
+.gate{min-height:100dvh;display:grid;place-items:center;padding:20px 14px}
+.gate-card{width:100%;max-width:410px;background:white;border:1px solid var(--line);border-radius:25px;overflow:hidden;box-shadow:var(--shadow)}
+.gate-card .hero{border-radius:0;box-shadow:none;padding:26px 24px 22px}
+.gate-card .hero h1{font-size:1.625rem;margin:12px 0 4px}.gate-card .hero p{margin:0}
+.gate-card .logo{background:#dcecce;color:var(--ink)}
+.gate-card form,.gate-wait{padding:20px 24px 24px}
+.field{margin-bottom:14px}.field input[dir=ltr]{text-align:left}
+.gate-card .primary{width:100%;min-height:48px}
+.pass{position:relative}.pass input{padding-right:70px!important}
+.pass button{position:absolute;right:6px;top:6px;bottom:6px;background:#e9f2e8;color:#285341;border-radius:8px;padding:0 10px;font-size:.75rem}
+.keep{display:flex;align-items:center;gap:11px;margin:2px 0 18px;cursor:pointer}.keep small{display:block;color:var(--muted);font-weight:normal;font-size:.75rem}
+button:disabled{opacity:.6;cursor:default}
+.offline{background:#fff4e7;border:1px solid #f1d1bc;color:#764729;border-radius:13px;padding:10px 14px;margin-bottom:14px;font-size:.8125rem;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.person{padding:13px 0;border-bottom:1px solid var(--line)}.person:last-child{border-bottom:0}
+.person-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.person strong{overflow-wrap:anywhere}.person small{color:var(--muted);font-size:.75rem}
+.person .progress-line{margin:9px 0 2px;height:6px}
+</style>
+</head>
+<body>
+<div id="gate" class="gate"><div class="gate-card">
+<div class="hero"><div class="logo">▣</div><h1 id="gateTitle">محل أبوي</h1><p id="gateSub">دليل العمل والتدريب</p></div>
+<div id="gateWait" class="gate-wait" role="status">جاري الاتصال بالخادم…</div>
+<form id="gateForm" class="hide">
+<div class="field hide" id="gNameBox"><label for="gName">اسمك</label><input id="gName" maxlength="80" autocomplete="name" placeholder="مثال ياسين"></div>
+<div class="field"><label for="gUser">اسم المستخدم</label><input id="gUser" dir="ltr" maxlength="30" autocomplete="username" autocapitalize="none" spellcheck="false" required><p class="form-note hide" id="gUserNote">أحرف إنجليزية وأرقام فقط، مثل yaseen</p></div>
+<div class="field"><label for="gPass">كلمة المرور</label><div class="pass"><input id="gPass" dir="ltr" type="password" maxlength="72" autocomplete="current-password" required><button type="button" id="gShow">إظهار</button></div><p class="form-note hide" id="gPassNote">8 أحرف على الأقل</p></div>
+<label class="keep" for="gKeep"><input type="checkbox" id="gKeep" class="switch" checked><span>احفظ بياناتي<small>يدخلك مباشرة على هذا الجهاز بدون كتابتها كل مرة</small></span></label>
+<button class="primary" id="gateBtn">دخول</button>
+<div id="gateError" class="save-error hide" role="alert"></div>
+<p class="form-note" id="gateHelp" style="margin-top:14px">ما عندك حساب أو نسيت كلمة المرور؟ اطلبها من مدير المحل</p>
+</form></div></div>
+
+<div id="app" class="hide">
+<div class="wrap">
+<header class="header"><div class="brand"><div class="logo">▣</div><div><strong id="shopName">محل أبوي</strong><small id="authorLine">دليل العمل والتدريب</small></div></div><button class="round" id="topAdd" onclick="openService()">＋ إضافة</button></header>
+<div id="offline" class="offline hide" role="status"><span>لا يوجد اتصال. تشاهد آخر نسخة محفوظة ولا يمكن الحفظ الآن</span><button class="small-btn" onclick="refresh(true)">إعادة المحاولة</button></div>
+<main>
+<section id="home" class="screen on">
+<div class="hero"><div class="eyebrow" id="hello">دليل الموظف</div><h1>كل شغل المحل<br>في مكان واحد</h1><p>تعرف على الخدمات وطريقة تنفيذها والإجراءات اليومية خطوة بخطوة</p><button class="primary" onclick="show('guide')">استعراض الدليل ←</button></div>
+<div class="stats"><div class="stat"><strong id="totalCount">0</strong><small>خدمة وإجراء</small></div><div class="stat"><strong id="categoryCount">0</strong><small>قسم</small></div><div class="stat"><strong id="learnedCount">0</strong><small>تم تعلمها</small></div></div>
+<div class="section-head"><h2>أقسام المحل</h2><button class="link" id="addCatHome" onclick="openCategory()">＋ قسم جديد</button></div><div id="homeCategories" class="categories"></div>
+<div class="section-head"><h2>آخر الإضافات</h2><button class="link" onclick="show('guide')">عرض الكل ←</button></div><div id="recent" class="services"></div>
+</section>
+<section id="guide" class="screen">
+<h1 class="page-title">دليل الخدمات</h1><p class="subtitle">ابحث عن أي مهمة أو خدمة من خدمات المحل</p>
+<div class="search"><span>⌕</span><input id="search" placeholder="ابحث باسم الخدمة أو طريقة العمل" autocomplete="off" oninput="renderGuide()"></div><div id="filters" class="chips"></div><div id="guideList" class="services"></div>
+</section>
+<section id="training" class="screen">
+<h1 class="page-title">تدريب الموظف</h1><p class="subtitle">تابع الخدمات التي تعلمتها وراجع ما تبقى</p>
+<div class="panel"><h3>تقدم التعلم</h3><strong id="progressText"></strong><div class="progress-line"><div id="progressBar"></div></div><p class="form-note">علامة التعلم للمراجعة الذاتية وليست اعتمادا مهنيا</p></div>
+<div class="section-head"><h2>خدمات تحتاج مراجعة</h2></div><div id="pending" class="services"></div>
+<div class="section-head"><h2>تم تعلمها</h2></div><div id="completed" class="services"></div>
+</section>
+<section id="settings" class="screen">
+<h1 class="page-title" id="settingsTitle">إدارة الدليل</h1><p class="subtitle" id="settingsSub">الحسابات والأقسام وإعدادات المحل</p>
+<div class="panel"><h3>حسابي</h3><div class="settings-row"><div><strong id="myName"></strong><small id="myRole"></small></div><button class="danger" onclick="logout()">تسجيل الخروج</button></div><div class="settings-row"><div><strong>كلمة المرور</strong><small>غيّرها إذا عرفها شخص آخر</small></div><button class="secondary" onclick="changePassword()">تغيير</button></div></div>
+<div class="panel mgr"><div class="section-head" style="margin-top:0"><h3>حسابات الموظفين</h3><button class="link" onclick="openPerson()">＋ حساب جديد</button></div><div id="people"></div></div>
+<div class="panel mgr"><h3>إعدادات المحل</h3><div class="settings-row"><div><strong>اسم المحل</strong><small id="currentName"></small></div><button class="secondary" onclick="renameShop()">تعديل</button></div><div class="settings-row"><div><strong>اسم معد الدليل</strong><small id="authorSetting">غير محدد</small></div><button class="secondary" onclick="editAuthor()">تعديل</button></div><div class="settings-row"><div><strong>عرض الدليل كموظف</strong><small>يخفي أدوات التعديل والمسودات على هذا الجهاز فقط</small></div><input aria-label="عرض الدليل كموظف" type="checkbox" class="switch" id="readerMode" onchange="setReader(this.checked)"></div></div>
+<div id="categorySettings" class="panel"><div class="section-head" style="margin-top:0"><h3>إدارة الأقسام</h3><button class="link" onclick="openCategory()">＋ إضافة</button></div><div id="categoryRows"></div></div>
+<div class="panel"><h3>حجم الخط</h3><div class="font-control"><button class="secondary" id="fontDown" onclick="changeFont(-10)" aria-label="تصغير الخط">−</button><output id="fontValue" aria-live="polite">100%</output><button class="secondary" id="fontUp" onclick="changeFont(10)" aria-label="تكبير الخط">＋</button><button class="small-btn" id="fontReset" onclick="changeFont(0,true)">الحجم الأصلي</button></div><p class="font-example">هذا مثال على حجم الخط الحالي في الدليل</p></div>
+<div class="panel mgr"><h3>الإملاء الصوتي</h3><p class="form-note">اضغط الإملاء الصوتي واختر سماح عند طلب إذن الميكروفون. إذا لم يعمل تحقق من إعدادات الأذونات في المتصفح ومن توفر الإنترنت.</p></div>
+<div class="panel mgr"><h3>النسخ الاحتياطي</h3><p class="form-note">البيانات محفوظة على الخادم وتظهر على كل الأجهزة. يمكنك أيضا تنزيل نسخة أو استيراد نسخة من الموقع القديم</p><div class="actions"><button class="primary" onclick="exportData()">تصدير نسخة</button><button class="secondary" onclick="document.getElementById('importFile').click()">استيراد نسخة</button><input type="file" accept=".json,application/json" id="importFile" hidden onchange="importData(this)"></div></div>
+<div class="panel"><h3>التدريب</h3><button class="danger" onclick="resetLearning()">إعادة ضبط تقدم تعلمي</button></div>
+</section>
+<section id="detail" class="screen"><button class="back" onclick="goBack()">← رجوع</button><div id="detailContent"></div></section>
+</main>
+</div>
+<nav class="nav"><div class="nav-inner"><button data-nav="home" class="active" onclick="show('home')"><span>⌂</span>الرئيسية</button><button data-nav="guide" onclick="show('guide')"><span>▤</span>الدليل</button><button data-nav="training" onclick="show('training')"><span>✓</span>التدريب</button><button data-nav="settings" onclick="show('settings')"><span>⚙</span><b id="navSettings" style="font-weight:inherit">الإدارة</b></button></div></nav>
+</div>
+<div class="modal-layer" id="modalLayer" onclick="if(event.target===this)closeModal()"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-head"><h2 id="modalTitle"></h2><button class="modal-close" onclick="closeModal()" aria-label="إغلاق">×</button></div><div id="modalBody"></div></div></div>
+<div class="modal-layer" id="confirmLayer"><div class="modal" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmMessage"><div class="modal-head"><h2 id="confirmTitle">تأكيد العملية</h2></div><p id="confirmMessage"></p><div class="actions"><button type="button" class="secondary" id="confirmCancel">إلغاء</button><button type="button" class="danger" id="confirmYes">تأكيد</button></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+'use strict';
+// مفتاح عام مخصص للمتصفح. الحماية الفعلية في صلاحيات قاعدة البيانات
+const API='https://finwhcpmzdnvyyvrlksp.supabase.co', API_KEY='sb_publishable_NTn1hUNkeDEnSe35xE0UuQ_PcKe0Ead', DOMAIN='@mahal-aboy.local';
+const $=id=>document.getElementById(id);
+const icons=['💻','📱','🎮','🛒','🧰','📋','🔌','📦','🖨️','🎧','📶','💡','🗂️'];
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,9);
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// «احفظ بياناتي»: الجلسة تبقى بعد إغلاق المتصفح، وبدونها تنتهي بإغلاق الصفحة
+const place=k=>(k==='session'||k==='cache')&&localStorage.getItem('mahal-forget')?sessionStorage:localStorage;
+const store={get(k){try{return JSON.parse(place(k).getItem('mahal-'+k))}catch(e){return null}},set(k,v){try{if(v==null){localStorage.removeItem('mahal-'+k);sessionStorage.removeItem('mahal-'+k)}else place(k).setItem('mahal-'+k,JSON.stringify(v))}catch(e){}}};
+function remember(on){store.set('session',null);store.set('cache',null);try{on?localStorage.removeItem('mahal-forget'):localStorage.setItem('mahal-forget','1')}catch(e){}}
+let state={name:'محل أبوي',author:'',reader:true,fontScale:100,categories:[],services:[],learned:[]};
+let me=null,people=[],teamLearned=[],ownerId=null,offline=false,saveInProgress=false,dataVersion=0,lastError='';
+function validData(d){
+ if(!d||typeof d.name!=='string'||!Array.isArray(d.categories)||!Array.isArray(d.services)||!Array.isArray(d.learned))throw Error('صيغة النسخة غير صحيحة');
+ const cats=new Set(),services=new Set();
+ d.categories.forEach(c=>{if(!c||typeof c.id!=='string'||!c.id||typeof c.name!=='string'||!c.name.trim()||typeof c.icon!=='string'||cats.has(c.id))throw Error('الأقسام غير صحيحة');cats.add(c.id)});
+ d.services.forEach(s=>{if(!s||typeof s.id!=='string'||!s.id||services.has(s.id)||!cats.has(s.category)||typeof s.title!=='string'||!s.title.trim()||!Array.isArray(s.steps)||s.steps.some(x=>typeof x!=='string'||!x.trim())||!['published','draft'].includes(s.status))throw Error('الخدمات غير صحيحة');for(const k of ['description','tools','notes','price'])if(typeof s[k]!=='string')throw Error('بيانات الخدمة غير صحيحة');services.add(s.id)});
+ return {name:d.name.trim()||'محل أبوي',author:typeof d.author==='string'?d.author.slice(0,100):'',categories:d.categories,services:d.services,learned:[...new Set(d.learned.filter(x=>services.has(x)))]};
+}
+
+/* ---------- الاتصال بالخادم ---------- */
+class ApiError extends Error{constructor(code,status){super(code);this.code=code;this.status=status}}
+const messages={network:'لا يوجد اتصال بالخادم. تحقق من الإنترنت وحاول مرة أخرى',invalid_credentials:'اسم المستخدم أو كلمة المرور غير صحيحة',over_request_rate_limit:'محاولات كثيرة. انتظر دقيقة ثم حاول مرة أخرى',weak_password:'كلمة المرور ضعيفة. استخدم 8 أحرف على الأقل',same_password:'كلمة المرور الجديدة هي نفسها الحالية',bad_username:'اسم المستخدم 3 أحرف على الأقل، إنجليزية وأرقام فقط',bad_name:'اكتب الاسم',username_taken:'اسم المستخدم مستخدم من قبل. اختر اسما آخر',already_setup:'تم إنشاء حساب المدير من قبل. سجّل الدخول',forbidden:'هذه العملية غير مسموحة لحسابك','42501':'هذه العملية غير مسموحة لحسابك',not_found:'الحساب غير موجود. حدّث الصفحة',signed_out:'انتهت الجلسة. سجّل الدخول من جديد'};
+const explain=e=>messages[e.code]||'حدث خطأ في الخادم. حاول مرة أخرى';
+async function request(path,{method='GET',body,token}={}){
+ let r,data=null;const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),15000);
+ try{r=await fetch(API+path,{method,cache:'no-store',signal:ctl.signal,headers:{apikey:API_KEY,'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},body:body===undefined?undefined:JSON.stringify(body)});const text=await r.text();try{data=text?JSON.parse(text):null}catch(e){}}
+ catch(e){throw new ApiError('network',0)}finally{clearTimeout(t)}
+ if(!r.ok)throw new ApiError(data?.error_code||data?.code||data?.error||'server',r.status);
+ return data;
+}
+function keepSession(d){const s={access:d.access_token,refresh:d.refresh_token,expires:Date.now()+d.expires_in*1000,user:d.user.id};store.set('session',s);return s}
+let refreshing=null;
+async function token(force=false){
+ const s=store.get('session');if(!s)throw new ApiError('signed_out',401);
+ if(!force&&s.expires-Date.now()>60000)return s.access;
+ refreshing??=request('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:{refresh_token:s.refresh}})
+  .then(d=>keepSession(d).access,e=>{const now=store.get('session');if(now&&now.refresh!==s.refresh)return now.access;throw e.status>=400&&e.status<500&&e.status!==429?new ApiError('signed_out',401):e})
+  .finally(()=>refreshing=null);
+ return refreshing;
+}
+async function api(path,opts={}){
+ try{
+  try{return await request(path,{...opts,token:await token()})}
+  catch(e){if(e.status!==401||e.code==='signed_out')throw e;return await request(path,{...opts,token:await token(true)})}
+ }catch(e){if(e.code==='signed_out')endSession(messages.signed_out);throw e}
+}
+const rest=q=>api('/rest/v1/'+q);
+const accounts=body=>api('/functions/v1/accounts',{method:'POST',body});
+const login=(username,password)=>request('/auth/v1/token?grant_type=password',{method:'POST',body:{email:username.trim().toLowerCase()+DOMAIN,password}});
+
+function applyRole(){const prefs=store.get('prefs')||{};state.fontScale=prefs.fontScale||100;state.reader=me?.role!=='manager'||!!prefs.reader}
+async function load(){
+ const id=store.get('session')?.user;
+ const [profiles,shop,categories,services,mine]=await Promise.all([rest('profiles?select=id,username,name,role&order=created_at'),rest('shop?select=name,author,owner_id'),rest('categories?select=id,name,icon&order=pos,id'),rest('services?select=id,category,title,description,tools,steps,notes,price,status,updated&order=created_at.desc,id'),rest('learned?select=service_id&user_id=eq.'+id)]);
+ const profile=profiles.find(p=>p.id===id);
+ if(!profile||!shop.length){endSession('هذا الحساب لم يعد موجودا. راجع مدير المحل');throw new ApiError('signed_out',401)}
+ const team=profile.role==='manager'?await rest('learned?select=user_id,service_id'):[];
+ return {profile,profiles,team,shop:shop[0],categories,services,mine:mine.map(x=>x.service_id)};
+}
+function adopt(d){
+ me=d.profile;people=d.profiles;teamLearned=d.team;ownerId=d.shop.owner_id;
+ state={...state,name:d.shop.name,author:d.shop.author,categories:d.categories,services:d.services,learned:d.mine};applyRole();
+}
+function cache(){store.set('cache',{profile:me,profiles:[me],team:[],shop:{name:state.name,author:state.author,owner_id:ownerId},categories:state.categories,services:state.services,mine:state.learned})}
+function setOffline(v){offline=v;$('offline').classList.toggle('hide',!v)}
+const busy=()=>saveInProgress||$('modalLayer').classList.contains('open')||!!confirmResolver;
+async function refresh(loud=false){
+ if(!me||busy())return;const version=dataVersion;
+ try{const d=await load();if(version!==dataVersion||busy()||!me)return;adopt(d);cache();setOffline(false);renderAll();if(loud)toast('تم الاتصال وتحديث البيانات')}
+ catch(e){if(e.code==='network')setOffline(true);if(loud&&me)toast(explain(e))}
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+setInterval(()=>{if(!document.hidden)refresh()},60000);
+
+const shape=s=>({id:s.id,category:s.category,title:s.title,description:s.description,tools:s.tools,steps:s.steps,notes:s.notes,price:s.price,status:s.status,updated:Math.trunc(Number(s.updated))||0});
+function changes(a,b){
+ const p={},rows=(x,f)=>new Map(x.map((v,i)=>[v.id,JSON.stringify(f(v,i))]));
+ if(a.name!==b.name||a.author!==b.author)p.shop={name:b.name,author:b.author};
+ const cat=(c,i)=>({id:c.id,name:c.name,icon:c.icon,pos:i});
+ for(const [key,f] of [['categories',cat],['services',shape]]){const before=rows(a[key],f),after=rows(b[key],f);
+  const up=[...after].filter(([id,v])=>before.get(id)!==v).map(([,v])=>JSON.parse(v)),del=[...before.keys()].filter(id=>!after.has(id));
+  if(up.length)p[key]=up;if(del.length)p['del_'+key]=del}
+ const learn=b.learned.filter(x=>!a.learned.includes(x)),unlearn=a.learned.filter(x=>!b.learned.includes(x));
+ if(learn.length)p.learn=learn;if(unlearn.length)p.unlearn=unlearn;
+ return p;
+}
+async function persist(candidate){
+ store.set('prefs',{fontScale:candidate.fontScale,reader:me?.role==='manager'&&candidate.reader});
+ const p=changes(state,candidate);if(!Object.keys(p).length)return true;
+ try{await api('/rest/v1/rpc/save_guide',{method:'POST',body:{p}});dataVersion++;setOffline(false);
+  const old=new Map(state.services.map(s=>[s.id,s])),content=s=>JSON.stringify([s.title,s.description,s.tools,s.steps,s.notes,s.price]);
+  const reset=new Set((p.services||[]).filter(s=>old.has(s.id)&&content(old.get(s.id))!==content(s)).map(s=>s.id)),gone=new Set([...(p.del_services||[]),...reset]);
+  teamLearned=teamLearned.filter(x=>!gone.has(x.service_id)&&x.user_id!==me.id).concat(candidate.learned.map(service_id=>({user_id:me.id,service_id})));
+  return true}
+ catch(e){lastError=explain(e);if(e.code==='network')setOffline(true);return false}
+}
+
+/* ---------- شاشة الدخول ---------- */
+let setupMode=false;
+function gate(mode,error){
+ setupMode=mode==='setup';$('gate').classList.remove('hide');$('app').classList.add('hide');$('gateWait').classList.add('hide');$('gateForm').classList.remove('hide');
+ $('gateTitle').textContent=setupMode?'إنشاء حساب المدير':'محل أبوي';$('gateSub').textContent=setupMode?'أول حساب هو المدير، وهو من يضيف حسابات الموظفين':'سجّل الدخول لفتح دليل العمل والتدريب';
+ for(const id of ['gNameBox','gUserNote','gPassNote'])$(id).classList.toggle('hide',!setupMode);$('gateHelp').classList.toggle('hide',setupMode);
+ $('gPass').autocomplete=setupMode?'new-password':'current-password';$('gateBtn').textContent=setupMode?'إنشاء الحساب والدخول':'دخول';if(!setupMode&&!$('gUser').value)$('gUser').value=store.get('user')||'';gateError(error);
+}
+function gateError(m){$('gateError').textContent=m||'';$('gateError').classList.toggle('hide',!m)}
+function enter(d){adopt(d);$('gate').classList.add('hide');$('app').classList.remove('hide');$('gPass').value='';activeCat='all';$('search').value='';show('home')}
+$('gShow').onclick=()=>{const on=$('gPass').type==='password';$('gPass').type=on?'text':'password';$('gShow').textContent=on?'إخفاء':'إظهار'};
+$('gateForm').onsubmit=async e=>{
+ e.preventDefault();const username=$('gUser').value.trim().toLowerCase(),password=$('gPass').value,name=$('gName').value.trim(),btn=$('gateBtn'),label=btn.textContent;
+ if(!/^[a-z0-9][a-z0-9_-]{2,29}$/.test(username))return gateError(messages.bad_username);
+ if(setupMode&&!name)return gateError(messages.bad_name);
+ if(setupMode&&password.length<8)return gateError(messages.weak_password);
+ gateError();btn.disabled=true;btn.textContent='لحظة…';
+ try{
+  if(setupMode){await request('/functions/v1/accounts',{method:'POST',body:{action:'setup',username,name,password}});gate('login');$('gateBtn').disabled=true}
+  const session=await login(username,password);remember($('gKeep').checked);keepSession(session);saveLogin($('gKeep').checked,username,password);enter(await load());cache();
+ }catch(err){if(err.code==='already_setup')gate('login');if(err.code!=='signed_out')gateError(explain(err))}
+ finally{btn.disabled=false;if(btn.textContent==='لحظة…')btn.textContent=label}
+};
+function endSession(message){store.set('session',null);store.set('cache',null);me=null;people=[];teamLearned=[];if(confirmResolver)finishConfirm(false);closeModal(true);state={...state,categories:[],services:[],learned:[]};gate('login',message)}
+// اسم المستخدم يحفظ هنا، وكلمة المرور يحفظها مدير كلمات المرور في المتصفح وليس الموقع
+function saveLogin(on,username,password){store.set('user',on?username:null);if(on&&window.PasswordCredential)try{navigator.credentials.store(new PasswordCredential({id:username,password,name:me?.name||username})).catch(()=>{})}catch(e){}}
+async function logout(){
+ if(!await askConfirm('تسجيل الخروج','ستحتاج اسم المستخدم وكلمة المرور للدخول مرة أخرى.','تسجيل الخروج'))return;
+ const s=store.get('session');if(s)request('/auth/v1/logout?scope=local',{method:'POST',token:s.access}).catch(()=>{});endSession();
+}
+async function initialize(){
+ const saved=store.get('session'),cached=store.get('cache');
+ if(saved){
+  if(cached?.profile?.id===saved.user)enter(cached);
+  try{const d=await load();if(me){adopt(d);renderAll()}else enter(d);cache();setOffline(false);return}
+  catch(e){if(e.code==='signed_out')return;if(me){setOffline(true);return}$('gateWait').innerHTML=esc(explain(e))+'<br><br><button class="primary" onclick="location.reload()">إعادة المحاولة</button>';return}
+ }
+ try{const s=await request('/functions/v1/accounts',{method:'POST',body:{action:'status'}});gate(s.needsSetup?'setup':'login')}
+ catch(e){gate('login',explain(e))}
+}
+
+/* ---------- الحسابات ---------- */
+const roleName=p=>p.id===ownerId?'المدير الأساسي':p.role==='manager'?'مدير':'موظف';
+function renderPeople(){
+ const manager=me?.role==='manager';document.querySelectorAll('.mgr').forEach(el=>el.classList.toggle('hide',!manager));
+ $('settingsTitle').textContent=manager?'إدارة الدليل':'حسابي';$('settingsSub').textContent=manager?'الحسابات والأقسام وإعدادات المحل':'كلمة المرور وحجم الخط';$('navSettings').textContent=manager?'الإدارة':'حسابي';
+ if(!me)return;$('myName').textContent=me.name;$('myRole').textContent=roleName(me)+' • '+me.username;$('hello').textContent='أهلا '+me.name;
+ if(!manager)return;const published=new Set(state.services.filter(s=>s.status==='published').map(s=>s.id));
+ $('people').innerHTML=people.map(p=>{const n=teamLearned.filter(x=>x.user_id===p.id&&published.has(x.service_id)).length,pct=published.size?Math.round(n/published.size*100):0;
+  const locked=p.id===me.id||p.id===ownerId;
+  return '<div class="person"><div class="person-top"><div><strong>'+esc(p.name)+'</strong> <span class="tag">'+roleName(p)+'</span><br><small><bdi>'+esc(p.username)+'</bdi> • تعلم '+n+' من '+published.size+'</small></div>'+(locked?'':'<div class="actions"><button class="small-btn" data-passperson="'+esc(p.id)+'">كلمة مرور جديدة</button><button class="small-btn red" data-delperson="'+esc(p.id)+'">حذف</button></div>')+'</div><div class="progress-line"><div style="width:'+pct+'%"></div></div></div>'}).join('')
+  +(people.length<2?'<p class="form-note">أضف حسابا لكل موظف ليدخل من هاتفه وتتابع تقدمه من هنا</p>':'');
+}
+const field=(id,label,attrs,note='')=>'<div class="field"><label for="'+id+'">'+label+'</label><input id="'+id+'" data-novoice '+attrs+'>'+(note?'<p class="form-note">'+note+'</p>':'')+'</div>';
+const passAttrs='type="password" dir="ltr" maxlength="72" autocomplete="new-password"';
+function accountForm(title,html,action,run){
+ modal(title,'<form id="accForm">'+html+'<div id="accError" class="save-error hide" role="alert"></div><div class="form-actions"><button class="secondary" type="button" onclick="closeModal()">إلغاء</button><button class="primary" id="accBtn">'+action+'</button></div></form>');
+ $('accForm').onsubmit=async e=>{e.preventDefault();if(saveInProgress)return;const btn=$('accBtn'),fail=m=>{if($('accError')){$('accError').textContent=m;$('accError').classList.remove('hide')}};
+  $('accError').classList.add('hide');saveInProgress=true;btn.disabled=true;let ok=false;
+  try{const problem=await run();if(problem)fail(problem);else ok=true}catch(err){fail(explain(err))}finally{saveInProgress=false;btn.disabled=false}
+  if(ok){closeModal();refresh()}}
+}
+function openPerson(){
+ accountForm('حساب جديد',field('pName','الاسم','maxlength="80" placeholder="مثال أحمد"')+field('pUser','اسم المستخدم','dir="ltr" maxlength="30" autocapitalize="none" spellcheck="false" autocomplete="off"','أحرف إنجليزية وأرقام فقط، مثل ahmad')+field('pPass','كلمة المرور',passAttrs,'8 أحرف على الأقل. أعطها للموظف، ويمكنه تغييرها من حسابه')+'<div class="field"><label for="pRole">الصلاحية</label><select id="pRole"><option value="employee">موظف — يقرأ ويسجل تعلمه</option><option value="manager">مدير — يعدل الدليل والحسابات</option></select></div>','إنشاء الحساب',async()=>{
+  const username=$('pUser').value.trim().toLowerCase(),name=$('pName').value.trim(),password=$('pPass').value;
+  if(!name)return messages.bad_name;if(!/^[a-z0-9][a-z0-9_-]{2,29}$/.test(username))return messages.bad_username;if(password.length<8)return messages.weak_password;
+  await accounts({action:'create',username,name,password,role:$('pRole').value});toast('تم إنشاء حساب '+name)});
+}
+function resetPerson(id){const p=people.find(x=>x.id===id);if(!p)return;accountForm('كلمة مرور جديدة لـ '+p.name,field('pPass','كلمة المرور الجديدة',passAttrs,'8 أحرف على الأقل'),'حفظ',async()=>{const password=$('pPass').value;if(password.length<8)return messages.weak_password;await accounts({action:'password',id,password});toast('تم تغيير كلمة المرور')})}
+async function removePerson(id){
+ const p=people.find(x=>x.id===id);if(!p||saveInProgress)return;
+ if(!await askConfirm('حذف الحساب','لن يستطيع «'+p.name+'» الدخول، وسيحذف سجل تعلمه نهائيا. هل تريد المتابعة؟','حذف الحساب'))return;
+ try{await accounts({action:'remove',id});people=people.filter(x=>x.id!==id);renderPeople();toast('تم حذف الحساب')}catch(e){toast(explain(e))}
+}
+function changePassword(){
+ accountForm('تغيير كلمة المرور',field('oldPass','كلمة المرور الحالية','type="password" dir="ltr" maxlength="72" autocomplete="current-password"')+field('pPass','كلمة المرور الجديدة',passAttrs,'8 أحرف على الأقل'),'حفظ',async()=>{
+  const password=$('pPass').value;if(password.length<8)return messages.weak_password;
+  try{keepSession(await login(me.username,$('oldPass').value))}catch(e){if(e.code==='invalid_credentials')return 'كلمة المرور الحالية غير صحيحة';throw e}
+  await api('/auth/v1/user',{method:'PUT',body:{password}});toast('تم تغيير كلمة المرور')});
+}
+
+let current='home',previous='guide',activeCat='all',detailId=null,toastTimer;
+function toast(message){$('toast').textContent=message;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2700)}
+// In-app confirmation works even where the browser blocks native alert/confirm dialogs.
+let confirmResolver=null;
+function askConfirm(title,message,action='تأكيد'){
+ if(confirmResolver)return Promise.resolve(false);
+ $('confirmTitle').textContent=title;$('confirmMessage').textContent=message;$('confirmYes').textContent=action;
+ $('confirmLayer').classList.add('open');
+ return new Promise(resolve=>{confirmResolver=resolve;$('confirmCancel').onclick=()=>finishConfirm(false);$('confirmYes').onclick=()=>finishConfirm(true);setTimeout(()=>$('confirmCancel').focus(),0)})
+}
+function finishConfirm(ok){if(!confirmResolver)return;const resolve=confirmResolver;confirmResolver=null;$('confirmLayer').classList.remove('open');resolve(ok)}
+async function commitCandidate(candidate,successMessage){
+ if(saveInProgress){toast('انتظر حتى تنتهي العملية الحالية');return false}
+ saveInProgress=true;
+ try{if(!await persist(candidate)){if(me)toast(lastError);return false}state=candidate;cache();renderAll();if(successMessage)toast(successMessage);return true}
+ catch(e){toast('تعذر حفظ التغيير ولم يتم تعديل البيانات');return false}
+ finally{saveInProgress=false}
+}
+function applyFont(){const scale=state.fontScale||100;document.documentElement.style.fontSize=scale+'%';$('fontValue').textContent=scale+'%';$('fontDown').disabled=scale<=80;$('fontUp').disabled=scale>=150;$('fontReset').disabled=scale===100}
+async function changeFont(delta,reset=false){const scale=reset?100:Math.max(80,Math.min(150,(state.fontScale||100)+delta));if(scale===(state.fontScale||100))return;await commitCandidate({...state,fontScale:scale},'تم تغيير حجم الخط')}
+async function deleteService(id){
+ if(state.reader||saveInProgress)return;
+ const service=state.services.find(s=>s.id===id);if(!service)return;
+ if(!await askConfirm('حذف الخدمة','سيتم حذف خدمة «'+service.title+'» وخطواتها وعلامات التعلم الخاصة بها عند الجميع. هل تريد المتابعة؟','حذف الخدمة'))return;
+ const candidate={...state,services:state.services.filter(x=>x.id!==id),learned:state.learned.filter(x=>x!==id)};
+ await commitCandidate(candidate,'تم حذف الخدمة بنجاح');
+}
+function catFor(id){return state.categories.find(c=>c.id===id)}
+function listVisible(){return state.services.filter(s=>!state.reader||s.status==='published')}
+function show(name){if(name!=='detail')detailId=null;current=name;document.querySelectorAll('.screen').forEach(el=>el.classList.toggle('on',el.id===name));document.querySelectorAll('[data-nav]').forEach(el=>el.classList.toggle('active',el.dataset.nav===(name==='detail'?previous:name)));renderAll();window.scrollTo(0,0)}
+function goBack(){show(previous)}
+function serviceCard(s){const c=catFor(s.category),done=state.learned.includes(s.id);return '<button class="service" data-open="'+esc(s.id)+'"><span class="tag">'+esc(c?.icon+' '+c?.name)+'</span> '+(s.status==='draft'?'<span class="tag draft">مسودة</span>':'')+'<h3>'+esc(s.title)+'</h3><p>'+esc(s.description||'خطوات تنفيذ الخدمة')+'</p><div class="service-foot"><span>'+s.steps.length+' خطوات</span><span class="'+(done?'done':'')+'">'+(done?'✓ تم تعلمها':'عرض التفاصيل ←')+'</span></div></button>'}
+function renderCards(id,items,empty){$(id).innerHTML=items.length?items.map(serviceCard).join(''):'<div class="empty">'+esc(empty)+'</div>'}
+function renderHome(){const services=listVisible();$('totalCount').textContent=services.length;$('categoryCount').textContent=state.categories.length;$('learnedCount').textContent=services.filter(s=>s.status==='published'&&state.learned.includes(s.id)).length;$('homeCategories').innerHTML=state.categories.map(c=>'<button class="cat" data-cat="'+esc(c.id)+'"><span class="emoji">'+esc(c.icon)+'</span><strong>'+esc(c.name)+'</strong><small>'+services.filter(s=>s.category===c.id).length+' خدمة</small></button>').join('')||'<div class="empty">لا توجد أقسام بعد</div>';renderCards('recent',[...services].sort((a,b)=>Number(b.updated||0)-Number(a.updated||0)).slice(0,4),'لم تتم إضافة خدمات بعد')}
+function renderGuide(){if(activeCat!=='all'&&!catFor(activeCat))activeCat='all';$('filters').innerHTML=[{id:'all',name:'الكل'},...state.categories].map(c=>'<button class="chip '+(activeCat===c.id?'active':'')+'" data-filter="'+esc(c.id)+'">'+esc(c.name)+'</button>').join('');let q=$('search').value.trim().toLocaleLowerCase();let items=listVisible().filter(s=>(activeCat==='all'||s.category===activeCat)&&[s.title,s.description,s.tools,s.notes,s.price,...s.steps,catFor(s.category)?.name].join(' ').toLocaleLowerCase().includes(q));renderCards('guideList',items,'لا توجد خدمات تطابق البحث')}
+function renderTraining(){let all=state.services.filter(s=>s.status==='published'),done=all.filter(s=>state.learned.includes(s.id)),pct=all.length?Math.round(done.length/all.length*100):0;$('progressText').textContent=done.length+' من '+all.length+' خدمة  •  '+pct+'%';$('progressBar').style.width=pct+'%';renderCards('pending',all.filter(s=>!state.learned.includes(s.id)),'لا توجد خدمات متبقية للمراجعة');renderCards('completed',done,'لم تحدد أي خدمة على أنها متعلمة بعد')}
+function renderSettings(){$('currentName').textContent=state.name;$('authorSetting').textContent=state.author||'غير محدد';$('readerMode').checked=state.reader;$('categorySettings').classList.toggle('hide',state.reader);$('categoryRows').innerHTML=state.categories.map(c=>'<div class="cat-row"><strong>'+esc(c.icon+' '+c.name)+'</strong><div class="actions"><button class="small-btn" data-editcat="'+esc(c.id)+'">تعديل</button><button class="small-btn red" data-delcat="'+esc(c.id)+'">حذف</button></div></div>').join('');renderPeople()}
+function renderAll(){applyFont();$('shopName').textContent=state.name;$('authorLine').textContent=state.author?'إعداد '+state.author:'دليل العمل والتدريب';$('topAdd').classList.toggle('hide',state.reader);$('addCatHome').classList.toggle('hide',state.reader);renderHome();renderGuide();renderTraining();renderSettings();if(current==='detail')renderDetail()}
+function openDetail(id){let s=state.services.find(x=>x.id===id);if(!s||state.reader&&s.status==='draft')return;if(current!=='detail')previous=current;detailId=id;show('detail')}
+function section(title,text,cls=''){return text?'<div class="panel '+cls+'"><h3>'+title+'</h3><div class="content-text">'+esc(text)+'</div></div>':''}
+function renderDetail(){let s=state.services.find(x=>x.id===detailId);if(!s){show('guide');return}let c=catFor(s.category),done=state.learned.includes(s.id);$('detailContent').innerHTML='<div class="detail-head"><span class="tag">'+esc(c?.icon+' '+c?.name)+'</span> '+(s.status==='draft'?'<span class="tag draft">مسودة</span>':'')+'<h1>'+esc(s.title)+'</h1><p>'+esc(s.description)+'</p></div>'+section('الأدوات والمتطلبات',s.tools)+'<div class="panel"><h3>طريقة العمل خطوة بخطوة</h3>'+(s.steps.length?s.steps.map((x,i)=>'<div class="step"><span class="number">'+(i+1)+'</span><p>'+esc(x)+'</p></div>').join(''):'<p class="form-note">لم تتم إضافة خطوات بعد</p>')+'</div>'+section('ملاحظات وتنبيهات',s.notes,'note')+section('السعر وسياسة الخدمة',s.price)+'<div class="actions">'+(s.status==='published'?'<button class="primary" id="learnBtn">'+(done?'✓ تم التعلم — إلغاء العلامة':'✓ تم تعلم هذه الخدمة')+'</button>':'')+(!state.reader?'<button class="secondary" id="editBtn">تعديل</button><button class="danger" id="delBtn">حذف</button>':'')+'</div>';if($('learnBtn'))$('learnBtn').onclick=()=>commitCandidate({...state,learned:done?state.learned.filter(x=>x!==s.id):[...new Set([...state.learned,s.id])]},done?'تم إلغاء علامة التعلم':'تم تسجيل التعلم');if($('editBtn'))$('editBtn').onclick=()=>openService(s.id);if($('delBtn'))$('delBtn').onclick=()=>deleteService(s.id)}
+
+let activeSpeech=null;
+const micIcon='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></svg>';
+function voiceStatus(message){const el=$('voiceStatus');if(el)el.textContent=message;else toast(message)}
+function stopVoice(abort=false){const session=activeSpeech;if(!session)return;try{abort?session.rec.abort():session.rec.stop()}catch(e){}if(abort){activeSpeech=null;session.btn.classList.remove('listening');session.btn.innerHTML=micIcon+' إملاء صوتي';session.btn.setAttribute('aria-pressed','false')}}
+function addVoice(field,container){
+ if(!field||field.dataset.voiceAdded)return;field.dataset.voiceAdded='1';
+ const btn=document.createElement('button');btn.type='button';btn.className='voice-btn';btn.innerHTML=micIcon+' إملاء صوتي';btn.setAttribute('aria-label','إملاء صوتي '+(field.labels?.[0]?.textContent||field.placeholder||''));btn.setAttribute('aria-pressed','false');
+ if(container){container.appendChild(btn)}else{const label=field.labels?.[0];const row=document.createElement('div');row.className='voice-row';if(label){label.before(row);row.append(label,btn)}else{field.before(row);row.append(btn)}}
+ btn.onclick=()=>startVoice(field,btn);
+}
+function setupModalVoice(){const body=$('modalBody'),fields=body.querySelectorAll('input:not([type=file]):not([type=hidden]):not([data-novoice]),textarea');if(!fields.length)return;const info=document.createElement('p');info.id='voiceStatus';info.className='voice-status';info.setAttribute('role','status');info.textContent='اضغط الإملاء الصوتي وتحدث بالعربية ثم أوقف الميكروفون قبل الحفظ';body.prepend(info);fields.forEach(f=>addVoice(f))}
+function appendVoice(field,phrase){if(!field.isConnected)return;let spoken=phrase.trim();if(!spoken)return;if(field.tagName==='TEXTAREA')spoken=spoken.replace(/(?:سطر جديد|سطرجديد)/g,'\n');const separator=field.id==='fSteps'?'\n':' ';let content=field.value?field.value+separator+spoken:spoken;if(field.maxLength>0)content=content.slice(0,field.maxLength);field.value=content;field.dispatchEvent(new Event('input',{bubbles:true}))}
+function startVoice(field,btn){
+ if(activeSpeech){if(activeSpeech.field===field){stopVoice();voiceStatus('جاري إنهاء الإملاء');return}stopVoice(true)}
+ const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!Speech){field.focus();voiceStatus('المتصفح لا يدعم زر الإملاء. استخدم ميكروفون لوحة مفاتيح الهاتف أو افتح الملف في Chrome أو Edge');return}
+ if(!window.isSecureContext){voiceStatus('افتح التطبيق من متصفح مباشر عبر HTTPS أو localhost للسماح بالميكروفون');return}
+ let rec;try{rec=new Speech()}catch(e){voiceStatus('تعذر تشغيل الإملاء الصوتي');return}
+ const session={rec,field,btn,failed:false};activeSpeech=session;rec.lang='ar-JO';rec.continuous=true;rec.interimResults=true;rec.maxAlternatives=1;
+ btn.classList.add('listening');btn.innerHTML=micIcon+' إيقاف الإملاء';btn.setAttribute('aria-pressed','true');voiceStatus('جاري تشغيل الميكروفون');
+ rec.onstart=()=>{if(activeSpeech===session)voiceStatus('استمع الآن — تحدث بالعربية')};
+ rec.onresult=e=>{if(activeSpeech!==session)return;let interim='';for(let i=e.resultIndex;i<e.results.length;i++){const result=e.results[i];if(result.isFinal)appendVoice(field,result[0].transcript);else interim+=result[0].transcript}voiceStatus(interim?'جاري التعرف: '+interim:'تم إدخال النص — تابع الحديث أو أوقف الإملاء')};
+ rec.onerror=e=>{if(activeSpeech!==session)return;session.failed=true;const messages={'not-allowed':'تم رفض إذن الميكروفون. افتح إعدادات الموقع في المتصفح واختر الميكروفون ثم السماح وأعد تحميل الصفحة','service-not-allowed':'خدمة الإملاء غير متاحة في هذا المتصفح','audio-capture':'لم يتم العثور على ميكروفون متاح','network':'تعذر الاتصال بخدمة الإملاء. تحقق من الإنترنت','no-speech':'لم يتم التعرف على حديث. حاول مرة أخرى'};voiceStatus(messages[e.error]||'تعذر الإملاء الصوتي. حاول مجددا أو استخدم لوحة المفاتيح')};
+ rec.onend=()=>{if(activeSpeech!==session)return;activeSpeech=null;btn.classList.remove('listening');btn.innerHTML=micIcon+' إملاء صوتي';btn.setAttribute('aria-pressed','false');if(!session.failed)voiceStatus('توقف الإملاء — راجع النص ويمكنك المتابعة أو الحفظ')};
+ try{rec.start()}catch(e){stopVoice(true);voiceStatus('لم يتم تشغيل الميكروفون. تحقق من صلاحيات المتصفح')}
+}
+function modal(title,html){$('modalTitle').textContent=title;$('modalBody').innerHTML=html;setupModalVoice();$('modalLayer').classList.add('open');document.body.style.overflow='hidden';setTimeout(()=>$('modalBody').querySelector('input,select,textarea')?.focus(),50)}
+function closeModal(force=false){if(saveInProgress&&!force)return;stopVoice(true);$('modalLayer').classList.remove('open');document.body.style.overflow='';$('modalBody').innerHTML=''}
+function openService(id){if(state.reader)return;if(!state.categories.length){toast('أضف قسما أولا');openCategory();return}const s=state.services.find(x=>x.id===id)||{category:activeCat!=='all'&&catFor(activeCat)?activeCat:state.categories[0].id,title:'',description:'',tools:'',steps:[],notes:'',price:'',status:'published'};modal(id?'تعديل الخدمة':'إضافة خدمة أو إجراء','<form id="serviceForm"><div class="form-grid"><div class="full"><label for="fTitle">اسم الخدمة أو المهمة *</label><input id="fTitle" required maxlength="140" value="'+esc(s.title)+'" placeholder="مثال تثبيت برنامج أو بيع شاشة"></div><div><label for="fCat">القسم *</label><select id="fCat">'+state.categories.map(c=>'<option value="'+esc(c.id)+'" '+(s.category===c.id?'selected':'')+'>'+esc(c.name)+'</option>').join('')+'</select></div><div><label for="fStatus">حالة النشر</label><select id="fStatus"><option value="published" '+(s.status==='published'?'selected':'')+'>منشور للموظف</option><option value="draft" '+(s.status==='draft'?'selected':'')+'>مسودة</option></select></div><div class="full"><label for="fDesc">شرح الخدمة</label><textarea id="fDesc" placeholder="ما الخدمة ومتى نستخدمها؟">'+esc(s.description)+'</textarea></div><div class="full"><label for="fTools">الأدوات والمتطلبات</label><textarea id="fTools" placeholder="أسماء البرامج أو الأدوات والمستلزمات">'+esc(s.tools)+'</textarea></div><div class="full"><label for="fSteps">خطوات التنفيذ</label><textarea id="fSteps" rows="6" placeholder="اكتب كل خطوة بسطر مستقل">'+esc(s.steps.join('\n'))+'</textarea><p class="form-note">كل سطر خطوة مرقمة ويمكن تركها فارغة واستكمالها لاحقا</p></div><div class="full"><label for="fNotes">ملاحظات وأخطاء يجب تجنبها</label><textarea id="fNotes" placeholder="تنبيهات أو حالات تحتاج الرجوع للمسؤول">'+esc(s.notes)+'</textarea></div><div class="full"><label for="fPrice">السعر أو سياسة المحل</label><input id="fPrice" value="'+esc(s.price)+'" placeholder="مثال حسب الفحص أو السعر المعتمد"></div></div>'+(id?'<p class="form-note">تعديل المحتوى يلغي علامة التعلم عند الجميع حتى يراجعوا الجديد</p>':'')+'<div class="form-actions"><button class="secondary" type="button" onclick="closeModal()">إلغاء</button><button class="primary" type="button" id="saveServiceBtn">حفظ الخدمة</button></div><div id="saveError" role="alert" class="save-error hide"></div></form>');const form=$('serviceForm'),button=$('saveServiceBtn');async function handleSave(){
+ if(saveInProgress)return;if(activeSpeech){voiceStatus('أوقف الإملاء أولا وانتظر ظهور النص ثم احفظ');return}
+ let title=$('fTitle').value.trim(),steps=$('fSteps').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
+ if(!title){$('saveError').textContent='اكتب اسم الخدمة أولا';$('saveError').classList.remove('hide');$('fTitle').focus();return}
+ let item={id:id||uid(),category:$('fCat').value,title,description:$('fDesc').value.trim(),tools:$('fTools').value.trim(),steps,notes:$('fNotes').value.trim(),price:$('fPrice').value.trim(),status:$('fStatus').value,updated:Date.now()};
+ const same=id&&JSON.stringify([s.title,s.description,s.tools,s.steps,s.notes,s.price])===JSON.stringify([item.title,item.description,item.tools,item.steps,item.notes,item.price]);
+ const candidate={...state,services:id?state.services.map(x=>x.id===id?item:x):[item,...state.services],learned:id&&!same?state.learned.filter(x=>x!==id):state.learned};
+ saveInProgress=true;button.disabled=true;button.textContent='جاري الحفظ…';$('saveError').classList.add('hide');
+ try{const ok=await persist(candidate);if(ok){state=candidate;cache();closeModal(true);$('search').value='';activeCat='all';openDetail(item.id);renderAll();toast('تم حفظ الخدمة بنجاح')}
+ else{const box=$('saveError');if(box){box.classList.remove('hide');box.textContent=lastError+' — ما كتبته ما زال موجودا هنا'}}}
+ catch(e){if($('saveError')){$('saveError').textContent='حدث خطأ أثناء الحفظ. بيانات الإدخال ما زالت موجودة. حاول مرة أخرى';$('saveError').classList.remove('hide')}}
+ finally{saveInProgress=false;button.disabled=false;button.textContent='حفظ الخدمة'}
+ }button.onclick=handleSave;form.onsubmit=e=>{e.preventDefault();handleSave()}
+}
+function openCategory(id){if(state.reader)return;let c=catFor(id)||{name:'',icon:'🗂️'};modal(id?'تعديل القسم':'قسم جديد','<form id="categoryForm"><label for="catName">اسم القسم *</label><input id="catName" required maxlength="45" value="'+esc(c.name)+'" placeholder="مثال الشبكات"><label for="catIcon" style="margin-top:12px">رمز القسم</label><select id="catIcon">'+[...new Set([...icons,c.icon])].map(i=>'<option '+(i===c.icon?'selected':'')+'>'+esc(i)+'</option>').join('')+'</select><div class="form-actions"><button class="secondary" type="button" onclick="closeModal()">إلغاء</button><button class="primary" type="button" id="saveCatBtn">حفظ القسم</button></div></form>');const saveCat=async()=>{if(activeSpeech){voiceStatus('أوقف الإملاء قبل الحفظ');return}let name=$('catName').value.trim();if(!name||state.categories.some(x=>x.id!==id&&x.name===name)){toast('اكتب اسما غير مكرر');return}let item={id:id||uid(),name,icon:$('catIcon').value};const candidate={...state,categories:id?state.categories.map(x=>x.id===id?item:x):[...state.categories,item]};if(await commitCandidate(candidate,'تم حفظ القسم'))closeModal()};$('saveCatBtn').onclick=saveCat;$('categoryForm').onsubmit=e=>{e.preventDefault();saveCat()}}
+async function deleteCategory(id){
+ if(state.reader||saveInProgress)return;
+ if(state.services.some(s=>s.category===id)){toast('انقل خدمات هذا القسم أو احذفها قبل حذف القسم');return}
+ const c=catFor(id);if(!c)return;
+ if(await askConfirm('حذف القسم','هل تريد حذف قسم «'+c.name+'»؟','حذف القسم'))await commitCandidate({...state,categories:state.categories.filter(x=>x.id!==id)},'تم حذف القسم بنجاح')
+}
+function editAuthor(){modal('اسم معد الدليل','<label for="authorInput">الاسم الذي يظهر أعلى الدليل</label><input id="authorInput" maxlength="100" value="'+esc(state.author||'')+'" placeholder="اسم معد الدليل"><p class="form-note">يظهر هذا الاسم لكل من لديه حساب</p><div class="form-actions"><button type="button" class="secondary" onclick="closeModal()">إلغاء</button><button type="button" class="primary" id="saveAuthor">حفظ الاسم</button></div>');$('saveAuthor').onclick=async()=>{if(activeSpeech){voiceStatus('أوقف الإملاء قبل الحفظ');return}if(await commitCandidate({...state,author:$('authorInput').value.trim()},'تم حفظ الاسم'))closeModal()}}
+function renameShop(){modal('اسم المحل','<label for="newShopName">اسم المحل</label><input id="newShopName" maxlength="80" value="'+esc(state.name)+'"><div class="form-actions"><button type="button" class="secondary" onclick="closeModal()">إلغاء</button><button type="button" class="primary" id="saveName">حفظ الاسم</button></div>');$('saveName').onclick=async()=>{if(activeSpeech){voiceStatus('أوقف الإملاء قبل الحفظ');return}let name=$('newShopName').value.trim();if(!name){toast('اكتب اسم المحل');return}if(await commitCandidate({...state,name},'تم حفظ الاسم'))closeModal()}}
+async function setReader(val){if(!await commitCandidate({...state,reader:val},val?'تعرض الدليل الآن كموظف':'تم تفعيل أدوات الإدارة'))renderSettings()}
+function exportData(){downloadBackup(state)}
+function downloadBackup(data){const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.href=url;a.download='shop-guide-backup-'+new Date().toISOString().slice(0,10)+'.json';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000)}
+async function importData(input){const file=input.files[0];input.value='';if(!file)return;try{if(file.size>10*1024*1024)throw Error('الملف أكبر من الحد المقبول');const data=validData(JSON.parse(await file.text()));if(await askConfirm('استيراد نسخة احتياطية','سيتم استبدال بيانات الدليل عند جميع الموظفين بالنسخة المستوردة. الحسابات لا تتغير. هل تريد المتابعة؟','استيراد النسخة')){if(await commitCandidate({...state,...data},'تم استيراد النسخة')){activeCat='all';$('search').value='';renderAll()}}}catch(e){toast('تعذر الاستيراد: '+e.message)}}
+async function resetLearning(){if(await askConfirm('إعادة ضبط التدريب','هل تريد مسح علامات التعلم الخاصة بك؟ لن تتأثر الخدمات ولا بقية الموظفين.','إعادة ضبط'))await commitCandidate({...state,learned:[]},'تمت إعادة ضبط التدريب')}
+
+document.addEventListener('click',e=>{let el=e.target.closest('[data-open],[data-cat],[data-filter],[data-editcat],[data-delcat],[data-passperson],[data-delperson]');if(!el)return;const d=el.dataset;if(d.open!==undefined)openDetail(d.open);else if(d.cat!==undefined){activeCat=d.cat;$('search').value='';show('guide')}else if(d.filter!==undefined){activeCat=d.filter;renderGuide()}else if(d.editcat!==undefined)openCategory(d.editcat);else if(d.delcat!==undefined)deleteCategory(d.delcat);else if(d.passperson!==undefined)resetPerson(d.passperson);else if(d.delperson!==undefined)removePerson(d.delperson)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(confirmResolver)finishConfirm(false);else closeModal()}});
+addVoice($('search'),$('search').parentElement);
+initialize();
+if(globalThis.navigator?.serviceWorker&&window.isSecureContext&&location.protocol==='https:')navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body>
+</html>
